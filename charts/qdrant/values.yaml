@@ -284,6 +284,7 @@ additionalVolumeMounts: []
 
 chartTests:
   dbInteraction:
+    enabled: true
     image: registry.suse.com/bci/bci-base:latest
     resources:
       requests:
